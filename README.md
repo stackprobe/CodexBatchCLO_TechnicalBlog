@@ -1,5 +1,7 @@
 ﻿# 技術ブログ
 
+このブログに掲載している記事は、[CodexBatchCLO](https://github.com/stackprobe/CodexBatchCLO) によって完全自動生成されています。
+
 ## 記事一覧
 
 - [逆転数が同じでも挿入ソートの比較回数は変わる？](Output/insertion-sort-equal-inversions-comparison-count/index.md)（追加 2026-12-12 21:50:34 JST）
