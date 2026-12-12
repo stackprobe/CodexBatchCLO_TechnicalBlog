@@ -4,6 +4,7 @@
 
 ## 記事一覧
 
+- [逆転数と末尾が同じでも、途中の連続区間でギャロッピングマージは速くなるか](Output/galloping-merge-with-equal-inversions-and-tails/index.md)（追加 2026-12-13 06:05:59 JST）
 - [逆転数が同じでも、マージの比較回数は変わるか](Output/merge-comparisons-with-equal-inversion-counts/index.md)（追加 2026-12-13 05:16:32 JST）
 - [重複の並び方で、トライ木は何個のノードを作り直すか](Output/trie-node-recreation-by-duplicate-order/index.md)（追加 2026-12-13 00:46:48 JST）
 - [逆転数が同じでも挿入ソートの比較回数は変わる？](Output/insertion-sort-equal-inversions-comparison-count/index.md)（追加 2026-12-12 21:50:34 JST）
