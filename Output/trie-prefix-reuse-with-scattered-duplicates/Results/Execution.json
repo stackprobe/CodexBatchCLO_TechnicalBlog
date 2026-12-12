@@ -1,0 +1,1 @@
+{"State":"measured","Command":"JsSandbox.exe Source/Experiment.js Results/Result.json --timeout-seconds 60 --memory-mib 1024 --max-output-bytes 1048576","Message":null,"ExitCode":0,"ElapsedMilliseconds":31949}
