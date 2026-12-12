@@ -2,4 +2,5 @@
 
 ## 記事一覧
 
+- [HyperLogLog の精度は小規模補正でどう変わる？](Output/hyperloglog-accuracy-small-range-correction/index.md)（追加 2026-12-12 17:23:50 JST）
 - [重複が散らばると、トライ木の接頭辞をどこまで再利用できるか](Output/trie-prefix-reuse-with-scattered-duplicates/index.md)（追加 2026-12-12 14:56:22 JST）
