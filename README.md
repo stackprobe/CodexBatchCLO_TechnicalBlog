@@ -4,6 +4,7 @@
 
 ## 記事一覧
 
+- [同じ頂点を同じ回数探しても、順番で Union-Find の経路圧縮のコストは変わるか？](Output/union-find-query-order-path-compression/index.md)（追加 2026-12-13 13:04:08 JST）
 - [逆転数と末尾が同じでも、途中の連続区間でギャロッピングマージは速くなるか](Output/galloping-merge-with-equal-inversions-and-tails/index.md)（追加 2026-12-13 06:05:59 JST）
 - [逆転数が同じでも、マージの比較回数は変わるか](Output/merge-comparisons-with-equal-inversion-counts/index.md)（追加 2026-12-13 05:16:32 JST）
 - [重複の並び方で、トライ木は何個のノードを作り直すか](Output/trie-node-recreation-by-duplicate-order/index.md)（追加 2026-12-13 00:46:48 JST）
